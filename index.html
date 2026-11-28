@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="El Vértice: periodismo independiente para entender lo que pasa y cambiar lo que importa." />
+  <title>EL VÉRTICE — Periodismo independiente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topline"><span>VIERNES, 27 DE NOVIEMBRE DE 2026</span><span>PERIODISMO INDEPENDIENTE · SIN PASTA DE PUBLICIDAD</span></div>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <a class="brand" href="#inicio" aria-label="El Vértice, inicio"><img src="assets/logo-cropped.png" alt="EL VÉRTICE" /></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="hemeroteca.html">Hemeroteca</a><a href="directo.html">En directo</a><a href="programacion.html">Programación</a><a href="carta.html">A la carta</a>
+    </nav>
+    <a class="editor-link" href="login.html">Panel editorial ↗</a>
+    <button class="support-btn" data-scroll="#suscripcion">Apóyanos <span>↗</span></button>
+  </header>
+
+  <main id="inicio">
+    <section class="hero wrap">
+      <div class="hero-copy"><p class="eyebrow">LA MIRADA QUE FALTA</p><h1>La información<br><em>también</em> se disputa.</h1><p class="hero-intro">Un medio independiente para leer entre líneas, poner los datos en común y contar la política desde abajo.</p><div class="hero-actions"><a class="button dark" href="#actualidad">Leer las historias <span>→</span></a><a class="text-link" href="transparencia.html">Conócenos</a></div></div>
+      <div class="hero-card"><div class="card-kicker">EN PORTADA · INVESTIGACIÓN</div><div class="hero-art"><span>+</span><span>+</span><span>+</span><div class="orbit"></div><div class="orbital-label">MAPA<br>DE PODER</div></div><div class="hero-card-body"><h2>Quién decide<br>sobre tu barrio</h2><p>Una investigación en 5 capítulos sobre vivienda, fondos públicos y las redes que los conectan.</p><div class="meta">POR EL VÉRTICE · 12 MIN DE LECTURA</div></div></div>
+    </section>
+
+    <section class="ticker"><div class="ticker-inner"><b>EN DIRECTO</b><span>La actualidad explicada sin ruido</span><span>→</span><span>Consulta nuestra agenda de datos y fuentes abiertas</span></div></section>
+
+    <section class="media-hub wrap" id="directo"><div class="media-heading"><div><p class="eyebrow">EL VÉRTICE TV</p><h2>En directo y<br><em>a la carta.</em></h2></div><a class="button dark" href="login.html">Gestionar emisión <span>↗</span></a></div><div class="media-grid"><div class="live-player"><div class="live-screen"><span class="live-badge">● EN DIRECTO</span><div class="play-button">▶</div><p id="liveTitle">La emisión aparecerá aquí cuando añadas el enlace</p></div><div class="player-bar"><span>EL VÉRTICE · INFORMACIÓN EN COMÚN</span><span id="liveStatus">Emisión preparada</span></div></div><div class="schedule-card" id="programacion"><div class="card-kicker">PROGRAMACIÓN · HOY</div><h3>La agenda del día</h3><div class="schedule-list"><div><b>09:00</b><span><strong>Primera lectura</strong><small>Noticias y contexto</small></span></div><div class="now"><b>13:30</b><span><strong>El Vértice en directo</strong><small>Actualidad · En emisión</small></span></div><div><b>18:00</b><span><strong>La mesa abierta</strong><small>Debate y análisis</small></span></div><div><b>21:00</b><span><strong>Resumen del día</strong><small>Las claves en 20 minutos</small></span></div></div></div></div><div class="vod-heading" id="carta"><p class="eyebrow">ARCHIVO AUDIOVISUAL</p><h3>A la carta</h3><a class="text-link" href="login.html">Añadir vídeo →</a></div><div class="vod-grid" id="vodGrid"><article class="vod-card"><div class="vod-thumb coral"><span>01</span><button aria-label="Reproducir">▶</button></div><div class="tag">ANÁLISIS · 18 MIN</div><h4>Quién decide sobre tu barrio</h4><p>La investigación completa, ahora disponible.</p></article><article class="vod-card"><div class="vod-thumb black"><span>02</span><button aria-label="Reproducir">▶</button></div><div class="tag">ENTREVISTA · 32 MIN</div><h4>La ciudad que se organiza</h4><p>Conversaciones desde los territorios.</p></article><article class="vod-card"><div class="vod-thumb acid"><span>03</span><button aria-label="Reproducir">▶</button></div><div class="tag">DATOS · 12 MIN</div><h4>El precio de vivir</h4><p>Los números detrás de la vivienda.</p></article></div></section>
+
+    <section class="section wrap" id="actualidad"><div class="section-head"><div><p class="eyebrow">LAS HISTORIAS DEL DÍA</p><h2>Lo que importa, ahora</h2></div><a class="text-link" href="hemeroteca.html">Ver toda la hemeroteca →</a></div><div class="story-grid" id="featuredGrid"></div></section>
+
+
+    <section class="section wrap split" id="ideas"><div><p class="eyebrow">LA TRIBUNA</p><h2>Ideas para<br><em>mover el marco.</em></h2><p>Opinión, cultura y pensamiento crítico con tiempo para argumentar.</p><a class="text-link" href="hemeroteca.html">Explorar la tribuna →</a></div><article class="opinion-card"><div class="portrait">EV</div><div><div class="card-kicker">COLUMNA · LAURA M.</div><h3>La ciudad que se construye<br>sin pedir permiso</h3><p>“La política urbana empieza mucho antes de las elecciones: empieza cuando decidimos qué vidas caben.”</p></div><span class="arrow">↗</span></article></section>
+
+    <section class="newsletter" id="suscripcion"><div class="wrap newsletter-inner"><div><p class="eyebrow">LA CARTA DE EL VÉRTICE</p><h2>Una lectura con criterio.<br><em>Una vez por semana.</em></h2></div><form id="newsletterForm"><label for="email">Recibe nuestras historias, datos y agenda</label><div class="input-row"><input id="email" type="email" placeholder="tu@email.com" required /><button class="button dark" type="submit">Suscribirme <span>→</span></button></div><small>Sin spam. Puedes darte de baja cuando quieras.</small><p class="form-message" aria-live="polite"></p></form></div></section>
+  </main>
+  <footer class="footer wrap"><div class="footer-brand"><div class="footer-logo-box"><img src="assets/logo-cropped.png" alt="El Vértice"></div><p>La mirada que falta.<br>El poder, en común.</p></div><div><p class="footer-title">Navega</p><a href="hemeroteca.html">Hemeroteca</a><a href="directo.html">En directo</a><a href="programacion.html">Programación</a><a href="carta.html">A la carta</a></div><div><p class="footer-title">El proyecto</p><a href="transparencia.html">Transparencia</a><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="login.html">Acceso editorial</a><a href="mailto:elverticetelevision@gmail.com">Contacto</a></div><div class="footer-note"><p>Hecho con independencia<br>desde Madrid, para todas.</p><span>© 2026 EL VÉRTICE</span></div></footer>
+  <div class="article-modal" id="articleModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" aria-label="Cerrar artículo" data-close-modal>×</button><div class="tag" id="modalCategory"></div><h2 id="modalTitle"></h2><p class="modal-lead" id="modalLead"></p><div class="modal-rule"></div><p id="modalBody"></p><button class="button dark" data-close-modal>Volver a las historias <span>←</span></button></article></div>
+  <script src="site.js"></script>
+<script src="lock.js"></script></body>
+</html>
