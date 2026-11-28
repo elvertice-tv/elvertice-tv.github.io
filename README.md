@@ -111,13 +111,14 @@ Este panel usa el almacenamiento del navegador, por lo que es una herramienta de
 - `directo.html`: reproductor y enlace de emisión.
 - `programacion.html`: parrilla completa.
 - `carta.html`: archivo audiovisual.
-- `datos.html`: análisis y metodología.
 - `transparencia.html`: quiénes somos, financiación y correcciones.
 - `admin.html`: panel editorial.
 
 ### Cómo conectar el panel de forma profesional
 
-La versión gratuita actual funciona como prototipo editorial local. Para que varias personas puedan entrar al panel y que los artículos se publiquen automáticamente hace falta una base de datos o un CMS. La opción gratuita más sencilla sería mantener los artículos como archivos Markdown dentro de GitHub y publicar cada cambio con Pages. La opción profesional sería conectar este diseño a WordPress, Ghost o un CMS propio; esas opciones pueden tener costes de alojamiento, así que no las he presentado como gratuitas.
+El panel editorial publica artículos y tribunas directamente en GitHub Pages. Entra en `login.html`, configura un token de GitHub con permiso de lectura y escritura para `elvertice-tv/elvertice-tv.github.io` y usa «Nueva pieza». El token se guarda únicamente durante la sesión del navegador. Las imágenes JPG, PNG y WebP se suben a `assets/articles/` y los textos se guardan en `content/articles.json`.
+
+La newsletter queda preparada con un flujo gratuito por correo: el botón abre un mensaje dirigido a `elverticetelevision@gmail.com` para gestionar manualmente la lista hasta conectar un proveedor especializado.
 
 ## Acceso al panel
 
